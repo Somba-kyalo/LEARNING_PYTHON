@@ -1,5 +1,329 @@
 [
     {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "name",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "name = \"SAMUEL MUSOMBA\"\nage = 21\nprint(f\"HELLO, {name} YOU ARE {age} YEARS OLD\")\nprint(\"=\" * 60)\nnum1 = int(input(\"ENTER A RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num1} as your first RANDOM NUMBER\")\nnum2 = int(input(\"ENTER ANOTHER RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num2} as your LAST RANDOM NUMBER\")\nprint(\"=\" * 60)\naddition = num1 + num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "age",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "age = 21\nprint(f\"HELLO, {name} YOU ARE {age} YEARS OLD\")\nprint(\"=\" * 60)\nnum1 = int(input(\"ENTER A RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num1} as your first RANDOM NUMBER\")\nnum2 = int(input(\"ENTER ANOTHER RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num2} as your LAST RANDOM NUMBER\")\nprint(\"=\" * 60)\naddition = num1 + num2\nprint(f\"THE ADDITION OF THE TWO RANDOM NUMBERS IS {addition}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num1",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "num1 = int(input(\"ENTER A RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num1} as your first RANDOM NUMBER\")\nnum2 = int(input(\"ENTER ANOTHER RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num2} as your LAST RANDOM NUMBER\")\nprint(\"=\" * 60)\naddition = num1 + num2\nprint(f\"THE ADDITION OF THE TWO RANDOM NUMBERS IS {addition}\")\nprint(\"=\" * 60)\nsubtraction = num1 - num2\nprint(f\"THE SUBTRACTION OF THE TWO RANDOM NUMBERS IS {subtraction}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num2",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "num2 = int(input(\"ENTER ANOTHER RANDOM NUMBER: \"))\nprint(f\"YOU HAVE CHOOSEN {num2} as your LAST RANDOM NUMBER\")\nprint(\"=\" * 60)\naddition = num1 + num2\nprint(f\"THE ADDITION OF THE TWO RANDOM NUMBERS IS {addition}\")\nprint(\"=\" * 60)\nsubtraction = num1 - num2\nprint(f\"THE SUBTRACTION OF THE TWO RANDOM NUMBERS IS {subtraction}\")\nprint(\"=\" * 60)\nmultiplication = num1 * num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "addition",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "addition = num1 + num2\nprint(f\"THE ADDITION OF THE TWO RANDOM NUMBERS IS {addition}\")\nprint(\"=\" * 60)\nsubtraction = num1 - num2\nprint(f\"THE SUBTRACTION OF THE TWO RANDOM NUMBERS IS {subtraction}\")\nprint(\"=\" * 60)\nmultiplication = num1 * num2\nprint(f\"THE MULTIPLICATION OF TWO NUMBERS YOU ENTERED IS {multiplication}\")\nprint(\"=\" * 60)\ndivision = num1 / num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "subtraction",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "subtraction = num1 - num2\nprint(f\"THE SUBTRACTION OF THE TWO RANDOM NUMBERS IS {subtraction}\")\nprint(\"=\" * 60)\nmultiplication = num1 * num2\nprint(f\"THE MULTIPLICATION OF TWO NUMBERS YOU ENTERED IS {multiplication}\")\nprint(\"=\" * 60)\ndivision = num1 / num2\nprint(f\"THE DIVISION OF TWO ENTERED NUMBERS IS {division}\")\nprint(\"=\" * 60)\nfloor_division = num1 // num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "multiplication",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "multiplication = num1 * num2\nprint(f\"THE MULTIPLICATION OF TWO NUMBERS YOU ENTERED IS {multiplication}\")\nprint(\"=\" * 60)\ndivision = num1 / num2\nprint(f\"THE DIVISION OF TWO ENTERED NUMBERS IS {division}\")\nprint(\"=\" * 60)\nfloor_division = num1 // num2\nprint(f\"THE DIVISION WITHOUT REMINDER IS {floor_division} \")\nprint(\"=\" * 60)\nmodulus = num1 % num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "division",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "division = num1 / num2\nprint(f\"THE DIVISION OF TWO ENTERED NUMBERS IS {division}\")\nprint(\"=\" * 60)\nfloor_division = num1 // num2\nprint(f\"THE DIVISION WITHOUT REMINDER IS {floor_division} \")\nprint(\"=\" * 60)\nmodulus = num1 % num2\nprint(f\"THE MODULUS OF THE TWO RANDOM NUMBERS IS {modulus}\")\nprint(\"=\" * 60)\nexponent = num1 ** num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "floor_division",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "floor_division = num1 // num2\nprint(f\"THE DIVISION WITHOUT REMINDER IS {floor_division} \")\nprint(\"=\" * 60)\nmodulus = num1 % num2\nprint(f\"THE MODULUS OF THE TWO RANDOM NUMBERS IS {modulus}\")\nprint(\"=\" * 60)\nexponent = num1 ** num2\nprint(f\"THE POWER OF the two random numbers is {exponent}\")\nprint(\"=\" * 60)\n#CHALLENGE 3",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "modulus",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "modulus = num1 % num2\nprint(f\"THE MODULUS OF THE TWO RANDOM NUMBERS IS {modulus}\")\nprint(\"=\" * 60)\nexponent = num1 ** num2\nprint(f\"THE POWER OF the two random numbers is {exponent}\")\nprint(\"=\" * 60)\n#CHALLENGE 3\nname1 = \"SAMUEL MUSOMBA\"\nprint(type(name1))\nage1 = 21",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "exponent",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "exponent = num1 ** num2\nprint(f\"THE POWER OF the two random numbers is {exponent}\")\nprint(\"=\" * 60)\n#CHALLENGE 3\nname1 = \"SAMUEL MUSOMBA\"\nprint(type(name1))\nage1 = 21\nprint(type(age1))\nweight = 56.25\nprint(type(weight))",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "name1",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "name1 = \"SAMUEL MUSOMBA\"\nprint(type(name1))\nage1 = 21\nprint(type(age1))\nweight = 56.25\nprint(type(weight))\nprint(\"=\" * 60)\nnumber1 = input(\"ENTER YOUR FIRST NUMBER: \")\nnumber2 = input(\"ENTER YOUR SECOND NUMBER: \")\nprint(number1)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "age1",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "age1 = 21\nprint(type(age1))\nweight = 56.25\nprint(type(weight))\nprint(\"=\" * 60)\nnumber1 = input(\"ENTER YOUR FIRST NUMBER: \")\nnumber2 = input(\"ENTER YOUR SECOND NUMBER: \")\nprint(number1)\nprint(number2)\nnum1 = int(number1)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "weight",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "weight = 56.25\nprint(type(weight))\nprint(\"=\" * 60)\nnumber1 = input(\"ENTER YOUR FIRST NUMBER: \")\nnumber2 = input(\"ENTER YOUR SECOND NUMBER: \")\nprint(number1)\nprint(number2)\nnum1 = int(number1)\nnum2 = int(number2)\nsum = num1 + num2",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "number1",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "number1 = input(\"ENTER YOUR FIRST NUMBER: \")\nnumber2 = input(\"ENTER YOUR SECOND NUMBER: \")\nprint(number1)\nprint(number2)\nnum1 = int(number1)\nnum2 = int(number2)\nsum = num1 + num2\nprint(sum)\nprint(\"=\" * 60)\n#CHALLENGE 5",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "number2",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "number2 = input(\"ENTER YOUR SECOND NUMBER: \")\nprint(number1)\nprint(number2)\nnum1 = int(number1)\nnum2 = int(number2)\nsum = num1 + num2\nprint(sum)\nprint(\"=\" * 60)\n#CHALLENGE 5\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num1",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "num1 = int(number1)\nnum2 = int(number2)\nsum = num1 + num2\nprint(sum)\nprint(\"=\" * 60)\n#CHALLENGE 5\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nproduct = input(\"ENTER NAME OF THE PRODUCT: \")\nprice = float(input(\"ENTER PRICE OF THE PRODUCT: \"))",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num2",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "num2 = int(number2)\nsum = num1 + num2\nprint(sum)\nprint(\"=\" * 60)\n#CHALLENGE 5\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nproduct = input(\"ENTER NAME OF THE PRODUCT: \")\nprice = float(input(\"ENTER PRICE OF THE PRODUCT: \"))\nquantity = float(input(\"ENTER QUANTITY OF THE PRODUCT\"))",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "sum",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "sum = num1 + num2\nprint(sum)\nprint(\"=\" * 60)\n#CHALLENGE 5\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nproduct = input(\"ENTER NAME OF THE PRODUCT: \")\nprice = float(input(\"ENTER PRICE OF THE PRODUCT: \"))\nquantity = float(input(\"ENTER QUANTITY OF THE PRODUCT\"))\ntotal = price * quantity",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "product",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "product = input(\"ENTER NAME OF THE PRODUCT: \")\nprice = float(input(\"ENTER PRICE OF THE PRODUCT: \"))\nquantity = float(input(\"ENTER QUANTITY OF THE PRODUCT\"))\ntotal = price * quantity\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nprint(f\"PRODUCT: {product}\")\nprint(f\"PRICE: {price}\")\nprint(f\"QUANTITY: {quantity}\")\nprint(f\"TOTAL: {total}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "price",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "price = float(input(\"ENTER PRICE OF THE PRODUCT: \"))\nquantity = float(input(\"ENTER QUANTITY OF THE PRODUCT\"))\ntotal = price * quantity\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nprint(f\"PRODUCT: {product}\")\nprint(f\"PRICE: {price}\")\nprint(f\"QUANTITY: {quantity}\")\nprint(f\"TOTAL: {total}\")\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "quantity",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "quantity = float(input(\"ENTER QUANTITY OF THE PRODUCT\"))\ntotal = price * quantity\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nprint(f\"PRODUCT: {product}\")\nprint(f\"PRICE: {price}\")\nprint(f\"QUANTITY: {quantity}\")\nprint(f\"TOTAL: {total}\")\nprint(\"=\" * 60)\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "total",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "total = price * quantity\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nprint(f\"PRODUCT: {product}\")\nprint(f\"PRICE: {price}\")\nprint(f\"QUANTITY: {quantity}\")\nprint(f\"TOTAL: {total}\")\nprint(\"=\" * 60)\nprint(\"=\" * 60)\n#CHALLENGE 6",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "radius",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "radius = float(input(\"ENTER RADIUS OF THE CIRCLE\"))\npie = 3.14\ndiameter = radius * 2\nprint(f\"DIAMETER: {diameter}\")\nprint(\"=\" * 60)\ncircumference = pie * 2 * radius\nprint(f\"CIRCUMFERENCE: {circumference}\")\nprint(\"=\" * 60)\narea = pie * (radius ** 2)\nprint(f\"AREA: {area}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "pie",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "pie = 3.14\ndiameter = radius * 2\nprint(f\"DIAMETER: {diameter}\")\nprint(\"=\" * 60)\ncircumference = pie * 2 * radius\nprint(f\"CIRCUMFERENCE: {circumference}\")\nprint(\"=\" * 60)\narea = pie * (radius ** 2)\nprint(f\"AREA: {area}\")\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "diameter",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "diameter = radius * 2\nprint(f\"DIAMETER: {diameter}\")\nprint(\"=\" * 60)\ncircumference = pie * 2 * radius\nprint(f\"CIRCUMFERENCE: {circumference}\")\nprint(\"=\" * 60)\narea = pie * (radius ** 2)\nprint(f\"AREA: {area}\")\nprint(\"=\" * 60)\n#CHALLENGE 8",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "circumference",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "circumference = pie * 2 * radius\nprint(f\"CIRCUMFERENCE: {circumference}\")\nprint(\"=\" * 60)\narea = pie * (radius ** 2)\nprint(f\"AREA: {area}\")\nprint(\"=\" * 60)\n#CHALLENGE 8\nfull_name = input(\"ENTER YOUR FULL NAME\")\nprint(full_name)\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "area",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "area = pie * (radius ** 2)\nprint(f\"AREA: {area}\")\nprint(\"=\" * 60)\n#CHALLENGE 8\nfull_name = input(\"ENTER YOUR FULL NAME\")\nprint(full_name)\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nprint(full_name.upper())\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "full_name",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "full_name = input(\"ENTER YOUR FULL NAME\")\nprint(full_name)\nprint(\"=\" * 60)\nprint(\"=\" * 60)\nprint(full_name.upper())\nprint(\"=\" * 60)\nprint(full_name.lower())\nprint(\"=\" * 60)\nprint(len(full_name))\nprint(\"=\" * 60)",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "Name",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "Name = input(\"ENTER YOUR NAME: \")\nAge = int(input(\"ENTER YOUR AGE: \"))\nCourse = input(\"ENTER YOUR COURSE OF STUDY: \")\nUniversity = input(\"ENTER UNIVERSITY OF YOUR STUDY: \")\nHeight = float(input(\"ENTER YOUR HEIGHT: \"))\nLanguage = input(\"ENTER YOUR FAVOURITE PROGRAMMING LANGUAGE\")\nprint(\"=\" * 60)\nprint(\"STUDENT PROFILE\")\nprint(\"=\" * 60)\nprint(f\"NAME: {Name}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "Age",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "Age = int(input(\"ENTER YOUR AGE: \"))\nCourse = input(\"ENTER YOUR COURSE OF STUDY: \")\nUniversity = input(\"ENTER UNIVERSITY OF YOUR STUDY: \")\nHeight = float(input(\"ENTER YOUR HEIGHT: \"))\nLanguage = input(\"ENTER YOUR FAVOURITE PROGRAMMING LANGUAGE\")\nprint(\"=\" * 60)\nprint(\"STUDENT PROFILE\")\nprint(\"=\" * 60)\nprint(f\"NAME: {Name}\")\nprint(f\"AGE: {Age}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "Course",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "Course = input(\"ENTER YOUR COURSE OF STUDY: \")\nUniversity = input(\"ENTER UNIVERSITY OF YOUR STUDY: \")\nHeight = float(input(\"ENTER YOUR HEIGHT: \"))\nLanguage = input(\"ENTER YOUR FAVOURITE PROGRAMMING LANGUAGE\")\nprint(\"=\" * 60)\nprint(\"STUDENT PROFILE\")\nprint(\"=\" * 60)\nprint(f\"NAME: {Name}\")\nprint(f\"AGE: {Age}\")\nprint(f\"COURSE: {Course}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "University",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "University = input(\"ENTER UNIVERSITY OF YOUR STUDY: \")\nHeight = float(input(\"ENTER YOUR HEIGHT: \"))\nLanguage = input(\"ENTER YOUR FAVOURITE PROGRAMMING LANGUAGE\")\nprint(\"=\" * 60)\nprint(\"STUDENT PROFILE\")\nprint(\"=\" * 60)\nprint(f\"NAME: {Name}\")\nprint(f\"AGE: {Age}\")\nprint(f\"COURSE: {Course}\")\nprint(f\"UNIVERSITY: {University}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "Height",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "Height = float(input(\"ENTER YOUR HEIGHT: \"))\nLanguage = input(\"ENTER YOUR FAVOURITE PROGRAMMING LANGUAGE\")\nprint(\"=\" * 60)\nprint(\"STUDENT PROFILE\")\nprint(\"=\" * 60)\nprint(f\"NAME: {Name}\")\nprint(f\"AGE: {Age}\")\nprint(f\"COURSE: {Course}\")\nprint(f\"UNIVERSITY: {University}\")\nprint(f\"HEIGHT: {Height}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "Language",
+        "kind": 5,
+        "importPath": "day 1 of learning python",
+        "description": "day 1 of learning python",
+        "peekOfCode": "Language = input(\"ENTER YOUR FAVOURITE PROGRAMMING LANGUAGE\")\nprint(\"=\" * 60)\nprint(\"STUDENT PROFILE\")\nprint(\"=\" * 60)\nprint(f\"NAME: {Name}\")\nprint(f\"AGE: {Age}\")\nprint(f\"COURSE: {Course}\")\nprint(f\"UNIVERSITY: {University}\")\nprint(f\"HEIGHT: {Height}\")\nprint(f\"FAVOURITE PROGRAMMING LANGUAGE: {Language}\")",
+        "detail": "day 1 of learning python",
+        "documentation": {}
+    },
+    {
         "label": "Patient",
         "kind": 6,
         "importPath": "learn",
