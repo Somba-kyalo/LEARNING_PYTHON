@@ -423,6 +423,105 @@
         "documentation": {}
     },
     {
+        "label": "number",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "number = int(input(\"ENTER A NUMBER: \"))\nif number % 2 == 0:\n    print(f\"THIS IS A EVEN NUMBER {number}\")\n#CHALLENGE 2\nage = int(input(\"ENTER YOUR AGE: \"))\n#if age == 0 and age <= 12:\nif age <= 12:\n    print(\"YOU ARE A CHILD\")\nelif age <= 17:\n    print(\"YOU ARE A TEENAGER\")",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "age",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "age = int(input(\"ENTER YOUR AGE: \"))\n#if age == 0 and age <= 12:\nif age <= 12:\n    print(\"YOU ARE A CHILD\")\nelif age <= 17:\n    print(\"YOU ARE A TEENAGER\")\nelif age <= 59:\n    print(\"YOU ARE AN ADULT\")\nelse:\n    print(\"YOU ARE A SENIOR\")",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num1",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "num1 = int(input(\"ENTER FIRST NUMBER: \"))\nnum2 = int(input(\"ENTER SECOND NUMBER: \"))\nnum3 = int(input(\"ENTER THIRD NUMBER: \"))\nprint(f\"THE LARGEST NUMBER IS: max(num1, num2, num3)\")\n#CHALLENGE 4\n#correct_password =python123\n#password = input(\"ENTER YOUR PASSWORD: \")\n#if password == correct_password:\n    #print(\"ACCESS GRANTED\")\n#else:",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num2",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "num2 = int(input(\"ENTER SECOND NUMBER: \"))\nnum3 = int(input(\"ENTER THIRD NUMBER: \"))\nprint(f\"THE LARGEST NUMBER IS: max(num1, num2, num3)\")\n#CHALLENGE 4\n#correct_password =python123\n#password = input(\"ENTER YOUR PASSWORD: \")\n#if password == correct_password:\n    #print(\"ACCESS GRANTED\")\n#else:\n    #print(\"ACCESS DENIED\")",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "num3",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "num3 = int(input(\"ENTER THIRD NUMBER: \"))\nprint(f\"THE LARGEST NUMBER IS: max(num1, num2, num3)\")\n#CHALLENGE 4\n#correct_password =python123\n#password = input(\"ENTER YOUR PASSWORD: \")\n#if password == correct_password:\n    #print(\"ACCESS GRANTED\")\n#else:\n    #print(\"ACCESS DENIED\")\n#print(\"ACCESS GRANTED\") if correct_password == python123 else: print(\"ACCESS DENIED\")",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "#password",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "#password = input(\"ENTER YOUR PASSWORD: \")\n#if password == correct_password:\n    #print(\"ACCESS GRANTED\")\n#else:\n    #print(\"ACCESS DENIED\")\n#print(\"ACCESS GRANTED\") if correct_password == python123 else: print(\"ACCESS DENIED\")\n#CHALLENGE 5\nn = int(input(\"ENTER A NUMBER\"))\nfor i in range(n):\n    print(n)",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "n",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "n = int(input(\"ENTER A NUMBER\"))\nfor i in range(n):\n    print(n)\n#CHALLENGE 6\nsentence = input(\"WRITE A SENTENCE: \")\nfor a, e, i, o, u in sentence:\n    print(\"number of vowels\")\n#CHALLENGE 7\nsecret_number = 8\nnumber = int(input(\"GUESS THE SECRET NUMBER\"))",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "sentence",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "sentence = input(\"WRITE A SENTENCE: \")\nfor a, e, i, o, u in sentence:\n    print(\"number of vowels\")\n#CHALLENGE 7\nsecret_number = 8\nnumber = int(input(\"GUESS THE SECRET NUMBER\"))\nif number == secret_number:\n    print(\"CORRECT!\")\nelse:\n    print(\"TRY AGAIN\")",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "secret_number",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "secret_number = 8\nnumber = int(input(\"GUESS THE SECRET NUMBER\"))\nif number == secret_number:\n    print(\"CORRECT!\")\nelse:\n    print(\"TRY AGAIN\")\n    #UNABLE TO SOLVE LOOPS\n#CHALLENGE 8\nnumb =  int(input(\"ENTER A POSITIVE NUMBER: \"))\nfor i in range(numb):",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "number",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "number = int(input(\"GUESS THE SECRET NUMBER\"))\nif number == secret_number:\n    print(\"CORRECT!\")\nelse:\n    print(\"TRY AGAIN\")\n    #UNABLE TO SOLVE LOOPS\n#CHALLENGE 8\nnumb =  int(input(\"ENTER A POSITIVE NUMBER: \"))\nfor i in range(numb):\n    numb +1",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
+        "label": "numb",
+        "kind": 5,
+        "importPath": "day 4 of learning python",
+        "description": "day 4 of learning python",
+        "peekOfCode": "numb =  int(input(\"ENTER A POSITIVE NUMBER: \"))\nfor i in range(numb):\n    numb +1\n    print(numb)\n#CHALLENGE 9",
+        "detail": "day 4 of learning python",
+        "documentation": {}
+    },
+    {
         "label": "Patient",
         "kind": 6,
         "importPath": "learn",
