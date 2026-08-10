@@ -542,37 +542,37 @@
     {
         "label": "Book",
         "kind": 6,
-        "importPath": "liblary",
-        "description": "liblary",
+        "importPath": "library",
+        "description": "library",
         "peekOfCode": "class Book:\n    def __init__(self, book_id, title, author, category, year):\n        self.book_id = book_id\n        self.title = title\n        self.author = author\n        self.category = category\n        self.year = year\n        self.borrowed = False\n    def display(self):\n        status = \"Borrowed\" if self.borrowed else \"Available\"",
-        "detail": "liblary",
+        "detail": "library",
         "documentation": {}
     },
     {
         "label": "Library",
         "kind": 6,
-        "importPath": "liblary",
-        "description": "liblary",
+        "importPath": "library",
+        "description": "library",
         "peekOfCode": "class Library:\n    def __init__(self):\n        self.books = {}\n    def add_book(self):\n        print(\"\\nADD NEW BOOK\")\n        book_id = input(\"Book ID: \")\n        if book_id in self.books:\n            print(\"Book ID already exists.\")\n            return\n        title = input(\"Title: \")",
-        "detail": "liblary",
+        "detail": "library",
         "documentation": {}
     },
     {
         "label": "display_menu",
         "kind": 2,
-        "importPath": "liblary",
-        "description": "liblary",
+        "importPath": "library",
+        "description": "library",
         "peekOfCode": "def display_menu():\n    print(\"\\n\" + \"=\" * 60)\n    print(\"           LIBRARY MANAGEMENT SYSTEM\")\n    print(\"=\" * 60)\n    print(\"1. Add Book\")\n    print(\"2. View All Books\")\n    print(\"3. Search Book\")\n    print(\"4. Update Book\")\n    print(\"5. Delete Book\")\n    print(\"6. Borrow Book\")",
-        "detail": "liblary",
+        "detail": "library",
         "documentation": {}
     },
     {
         "label": "main",
         "kind": 2,
-        "importPath": "liblary",
-        "description": "liblary",
+        "importPath": "library",
+        "description": "library",
         "peekOfCode": "def main():\n    library = Library()\n    while True:\n        display_menu()\n        choice = input(\"Enter your choice (1-10): \")\n        if choice == \"1\":\n            library.add_book()\n        elif choice == \"2\":\n            library.view_books()\n        elif choice == \"3\":",
-        "detail": "liblary",
+        "detail": "library",
         "documentation": {}
     },
     {
